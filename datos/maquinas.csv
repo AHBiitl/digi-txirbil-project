@@ -1,0 +1,9 @@
+id,codigo,nombre,tipo,anio_adquisicion,coste_hora_eur,turnos,seccion
+1,TC-01,Torno CNC 2 ejes,Torneado,2012,45,2,Torneado
+2,TC-02,Torno CNC con herramienta motorizada,Torneado,2019,55,3,Torneado
+3,TC-03,Torno CNC de cabezal móvil,Torneado,2021,60,3,Torneado
+4,CM-01,Centro de mecanizado vertical 3 ejes,Fresado,2015,50,2,Fresado
+5,CM-02,Centro de mecanizado vertical 3 ejes,Fresado,2020,55,3,Fresado
+6,CM-03,Centro de mecanizado 5 ejes,Fresado,2009,85,3,Fresado
+7,RE-01,Rectificadora cilíndrica CNC,Rectificado,2014,60,2,Acabados
+8,FC-01,Fresadora convencional,Fresado,1998,35,1,Fresado

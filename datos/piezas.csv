@@ -1,0 +1,31 @@
+id,referencia,descripcion,cliente_id,maquina_id,material,tiempo_ciclo_min,precio_unitario_eur,coste_material_eur,tolerancia_mm
+1,TX-1001,Eje principal multiplicadora,1,1,Acero 42CrMo4 (F-1252),38.0,182.0,41.5,0.02
+2,TX-1002,Brida de unión pala,1,5,Acero C45 (F-1140),26.0,96.0,22.8,0.05
+3,TX-1003,Casquillo de rodamiento,1,2,Acero 42CrMo4 (F-1252),9.5,31.5,6.1,0.015
+4,TX-1101,Soporte de freno bogie,2,4,Fundición nodular GJS-500,22.0,74.0,18.4,0.05
+5,TX-1102,Eje de tracción rectificado,2,7,Acero 42CrMo4 (F-1252),31.0,141.0,9.0,0.008
+6,TX-1103,Pasador de enganche,2,1,Acero 42CrMo4 (F-1252),6.0,18.9,3.2,0.02
+7,TX-1201,Soporte de actuador de flap,3,6,Aluminio 7075-T6,48.0,389.0,46.0,0.01
+8,TX-1202,Herraje estructural,3,6,Titanio Ti6Al4V,72.0,845.0,168.0,0.01
+9,TX-1203,Casquillo de bisagra,3,3,Inoxidable AISI 316L,7.5,54.0,4.9,0.008
+10,TX-1301,Piñón de transmisión,4,2,Acero C45 (F-1140),14.0,39.0,7.4,0.03
+11,TX-1302,Placa soporte de cuchillas,4,8,Acero C45 (F-1140),18.0,28.5,9.6,0.1
+12,TX-1303,Buje de rueda,4,1,Fundición nodular GJS-500,16.0,44.0,11.2,0.05
+13,TX-1401,Cuerpo de válvula,5,5,Acero C45 (F-1140),34.0,118.0,19.7,0.02
+14,TX-1402,Vástago de cilindro,5,7,Acero 42CrMo4 (F-1252),19.0,66.0,5.0,0.01
+15,TX-1403,Tapa de cilindro,5,4,Acero C45 (F-1140),15.0,41.0,8.3,0.03
+16,TX-1501,Racor hidráulico,6,3,Latón CuZn39Pb3,2.4,4.1,0.95,0.02
+17,TX-1502,Soporte de motor,6,5,Aluminio 7075-T6,11.0,33.0,7.8,0.03
+18,TX-1503,Casquillo antivibración,6,2,Acero C45 (F-1140),3.8,6.7,1.1,0.02
+19,TX-1601,Carcasa de reductor,7,6,Fundición nodular GJS-500,64.0,312.0,58.0,0.02
+20,TX-1602,Eje de salida,7,2,Acero 42CrMo4 (F-1252),21.0,87.0,14.2,0.015
+21,TX-1603,Eje rectificado de entrada,7,7,Acero 42CrMo4 (F-1252),17.0,72.0,4.0,0.006
+22,TX-1701,Rodete de bomba,8,6,Inoxidable AISI 316L,55.0,268.0,39.0,0.03
+23,TX-1702,Eje de bomba,8,1,Inoxidable AISI 316L,24.0,79.0,15.3,0.02
+24,TX-1703,Tapa de cierre,8,4,Inoxidable AISI 316L,20.0,58.0,12.6,0.05
+25,TX-1801,Bulón de pluma,9,1,Acero 42CrMo4 (F-1252),28.0,92.0,21.0,0.03
+26,TX-1802,Placa de anclaje,9,8,Acero C45 (F-1140),25.0,37.0,14.5,0.2
+27,TX-1803,Polea de cable,9,5,Acero C45 (F-1140),29.0,88.0,17.9,0.05
+28,TX-1901,Tornillo pedicular (preserie),10,3,Titanio Ti6Al4V,12.0,96.0,9.8,0.005
+29,TX-1902,Placa de osteosíntesis,10,6,Titanio Ti6Al4V,40.0,410.0,31.0,0.01
+30,TX-1903,Instrumental: mango,10,4,Inoxidable AISI 316L,13.0,47.0,5.8,0.05

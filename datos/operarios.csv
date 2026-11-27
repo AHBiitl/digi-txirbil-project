@@ -1,0 +1,23 @@
+id,nombre,apellidos,categoria,turno,maquina_habitual_id,fecha_alta,fecha_baja
+1,Iñaki,Etxebarria Ruiz,Oficial 1ª,mañana,1,2008-03-03,
+2,Marta,Gómez Uriarte,Oficial 1ª,mañana,2,2014-09-01,
+3,Jon,Arrieta Saez,Oficial 1ª,mañana,3,2016-02-15,
+4,Lucía,Fernández Olabarri,Oficial 1ª,mañana,4,2011-06-06,
+5,Aitor,Larrañaga Pérez,Oficial 2ª,mañana,5,2019-01-14,
+6,Koldo,Bilbao Aguirre,Oficial 1ª,mañana,6,2005-10-03,
+7,Nerea,Zubizarreta Gil,Oficial 1ª,mañana,7,2013-04-08,
+8,Rafael,Moreno Iturbe,Oficial 2ª,mañana,8,2001-05-21,
+9,Ane,Goikoetxea López,Oficial 2ª,tarde,1,2020-03-02,
+10,David,Sánchez Elorza,Oficial 1ª,tarde,2,2012-11-05,
+11,Unai,Ibarra Castro,Oficial 2ª,tarde,3,2021-09-13,
+12,Sara,Mendizabal Ortiz,Oficial 1ª,tarde,4,2015-01-19,
+13,Óscar,Ruiz de Azua Prieto,Oficial 1ª,tarde,5,2017-07-03,2026-02-27
+14,Gorka,Altuna Vega,Oficial 1ª,tarde,6,2010-02-01,
+15,Itziar,Rojo Barrenetxea,Oficial 2ª,tarde,7,2018-10-22,
+16,Mikel,Urrutia Navarro,Especialista,tarde,,2022-04-04,
+17,Javier,Ortega Lasa,Oficial 1ª,noche,2,2009-08-31,
+18,Eneko,Garmendia Ríos,Oficial 2ª,noche,3,2018-03-05,
+19,Ibon,Serrano Agirre,Oficial 1ª,noche,5,2007-01-08,
+20,Andoni,Martín Zabala,Oficial 1ª,noche,6,2012-05-14,2025-08-29
+21,Leire,Arana Domínguez,Especialista,noche,6,2025-09-01,
+22,Pablo,Echeverría Toledo,Especialista,tarde,5,2026-03-02,

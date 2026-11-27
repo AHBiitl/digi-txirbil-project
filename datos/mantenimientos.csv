@@ -1,0 +1,175 @@
+id,maquina_id,fecha,tipo,descripcion,horas,coste_eur,realizado_por
+1,1,2025-01-04,Preventivo,Limpieza de filtros y refrigerante,2,195.91,Servicio técnico externo
+2,1,2025-02-01,Preventivo,Engrase y revisión de niveles,4,337.26,Mantenimiento interno
+3,1,2025-03-01,Preventivo,Engrase y revisión de niveles,2,198.45,Servicio técnico externo
+4,1,2025-04-05,Preventivo,Revisión de holguras y nivelación,4,313.44,Mantenimiento interno
+5,1,2025-05-03,Preventivo,Limpieza de filtros y refrigerante,3,291.38,Mantenimiento interno
+6,1,2025-06-07,Preventivo,Limpieza de filtros y refrigerante,3,233.86,Servicio técnico externo
+7,1,2025-07-05,Preventivo,Limpieza de filtros y refrigerante,3,274.1,Servicio técnico externo
+8,1,2025-08-02,Preventivo,Revisión de holguras y nivelación,2,243.87,Mantenimiento interno
+9,1,2025-09-06,Preventivo,Revisión de holguras y nivelación,3,249.22,Mantenimiento interno
+10,1,2025-10-04,Preventivo,Limpieza de filtros y refrigerante,3,256.27,Servicio técnico externo
+11,1,2025-11-01,Preventivo,Engrase y revisión de niveles,2,216.6,Mantenimiento interno
+12,1,2025-12-06,Preventivo,Revisión general mensual,2,215.18,Mantenimiento interno
+13,1,2026-01-03,Preventivo,Revisión general mensual,2,213.31,Servicio técnico externo
+14,1,2026-02-07,Preventivo,Engrase y revisión de niveles,2,123.77,Mantenimiento interno
+15,1,2026-03-07,Preventivo,Revisión de holguras y nivelación,2,224.25,Servicio técnico externo
+16,1,2026-04-04,Preventivo,Engrase y revisión de niveles,2,216.19,Mantenimiento interno
+17,1,2026-05-02,Preventivo,Revisión general mensual,2,213.21,Servicio técnico externo
+18,1,2026-06-06,Preventivo,Limpieza de filtros y refrigerante,2,144.66,Mantenimiento interno
+19,1,2026-07-04,Preventivo,Revisión de holguras y nivelación,4,264.15,Servicio técnico externo
+20,1,2026-08-01,Preventivo,Limpieza de filtros y refrigerante,3,221.85,Mantenimiento interno
+21,1,2026-09-05,Preventivo,Limpieza de filtros y refrigerante,2,268.19,Servicio técnico externo
+22,1,2026-10-03,Preventivo,Revisión de holguras y nivelación,4,320.0,Servicio técnico externo
+23,1,2026-11-07,Preventivo,Engrase y revisión de niveles,2,239.56,Mantenimiento interno
+24,2,2025-01-04,Preventivo,Revisión de holguras y nivelación,3,296.54,Mantenimiento interno
+25,2,2025-02-01,Preventivo,Limpieza de filtros y refrigerante,3,288.75,Servicio técnico externo
+26,2,2025-03-01,Preventivo,Limpieza de filtros y refrigerante,2,176.53,Mantenimiento interno
+27,2,2025-04-05,Preventivo,Engrase y revisión de niveles,2,254.98,Mantenimiento interno
+28,2,2025-05-03,Preventivo,Revisión general mensual,4,216.38,Mantenimiento interno
+29,2,2025-06-07,Preventivo,Engrase y revisión de niveles,4,353.77,Mantenimiento interno
+30,2,2025-07-05,Preventivo,Limpieza de filtros y refrigerante,4,331.42,Mantenimiento interno
+31,2,2025-08-02,Preventivo,Revisión de holguras y nivelación,2,125.62,Mantenimiento interno
+32,2,2025-09-06,Preventivo,Revisión de holguras y nivelación,3,310.26,Mantenimiento interno
+33,2,2025-10-04,Preventivo,Revisión general mensual,2,272.06,Servicio técnico externo
+34,2,2025-11-01,Preventivo,Revisión general mensual,3,254.05,Servicio técnico externo
+35,2,2025-12-06,Preventivo,Engrase y revisión de niveles,4,213.52,Mantenimiento interno
+36,2,2026-01-03,Preventivo,Revisión de holguras y nivelación,2,246.79,Mantenimiento interno
+37,2,2026-02-07,Preventivo,Revisión general mensual,3,277.73,Mantenimiento interno
+38,2,2026-03-07,Preventivo,Limpieza de filtros y refrigerante,4,257.31,Servicio técnico externo
+39,2,2026-04-04,Preventivo,Engrase y revisión de niveles,2,205.41,Servicio técnico externo
+40,2,2026-05-02,Preventivo,Revisión general mensual,4,278.52,Servicio técnico externo
+41,2,2026-06-06,Preventivo,Revisión de holguras y nivelación,4,314.68,Mantenimiento interno
+42,2,2026-07-04,Preventivo,Revisión de holguras y nivelación,4,341.79,Mantenimiento interno
+43,2,2026-08-01,Preventivo,Limpieza de filtros y refrigerante,3,174.57,Mantenimiento interno
+44,2,2026-09-05,Preventivo,Revisión de holguras y nivelación,4,369.73,Servicio técnico externo
+45,2,2026-10-03,Preventivo,Engrase y revisión de niveles,2,266.89,Mantenimiento interno
+46,2,2026-11-07,Preventivo,Limpieza de filtros y refrigerante,4,296.31,Mantenimiento interno
+47,3,2025-01-04,Preventivo,Limpieza de filtros y refrigerante,2,188.64,Servicio técnico externo
+48,3,2025-02-01,Preventivo,Revisión de holguras y nivelación,2,246.06,Mantenimiento interno
+49,3,2025-03-01,Preventivo,Engrase y revisión de niveles,4,360.57,Mantenimiento interno
+50,3,2025-04-05,Preventivo,Engrase y revisión de niveles,4,232.63,Mantenimiento interno
+51,3,2025-05-03,Preventivo,Revisión general mensual,4,277.48,Mantenimiento interno
+52,3,2025-06-07,Preventivo,Engrase y revisión de niveles,4,241.36,Mantenimiento interno
+53,3,2025-07-05,Preventivo,Engrase y revisión de niveles,4,359.03,Mantenimiento interno
+54,3,2025-08-02,Preventivo,Revisión general mensual,2,150.33,Servicio técnico externo
+55,3,2025-09-06,Preventivo,Limpieza de filtros y refrigerante,3,194.93,Mantenimiento interno
+56,3,2025-10-04,Preventivo,Limpieza de filtros y refrigerante,3,189.93,Servicio técnico externo
+57,3,2025-11-01,Preventivo,Revisión general mensual,2,218.69,Mantenimiento interno
+58,3,2025-12-06,Preventivo,Revisión de holguras y nivelación,2,146.53,Servicio técnico externo
+59,3,2026-01-03,Preventivo,Revisión general mensual,4,308.75,Mantenimiento interno
+60,3,2026-02-07,Preventivo,Limpieza de filtros y refrigerante,3,308.4,Mantenimiento interno
+61,3,2026-03-07,Preventivo,Limpieza de filtros y refrigerante,3,296.31,Servicio técnico externo
+62,3,2026-04-04,Preventivo,Revisión de holguras y nivelación,3,206.88,Mantenimiento interno
+63,3,2026-05-02,Preventivo,Limpieza de filtros y refrigerante,2,208.49,Mantenimiento interno
+64,3,2026-06-06,Preventivo,Revisión de holguras y nivelación,3,291.71,Servicio técnico externo
+65,3,2026-07-04,Preventivo,Revisión de holguras y nivelación,3,164.33,Servicio técnico externo
+66,3,2026-08-01,Preventivo,Engrase y revisión de niveles,2,154.06,Servicio técnico externo
+67,3,2026-09-05,Preventivo,Limpieza de filtros y refrigerante,3,302.61,Mantenimiento interno
+68,3,2026-10-03,Preventivo,Engrase y revisión de niveles,3,207.48,Servicio técnico externo
+69,3,2026-11-07,Preventivo,Limpieza de filtros y refrigerante,4,259.61,Mantenimiento interno
+70,4,2025-01-04,Preventivo,Engrase y revisión de niveles,4,315.82,Mantenimiento interno
+71,4,2025-02-01,Preventivo,Revisión general mensual,4,361.53,Servicio técnico externo
+72,4,2025-03-01,Preventivo,Engrase y revisión de niveles,4,257.39,Servicio técnico externo
+73,4,2025-04-05,Preventivo,Engrase y revisión de niveles,4,264.62,Mantenimiento interno
+74,4,2025-05-03,Preventivo,Engrase y revisión de niveles,3,299.07,Mantenimiento interno
+75,4,2025-06-07,Preventivo,Revisión general mensual,2,198.57,Servicio técnico externo
+76,4,2025-07-05,Preventivo,Engrase y revisión de niveles,4,242.46,Mantenimiento interno
+77,4,2025-08-02,Preventivo,Engrase y revisión de niveles,3,286.48,Servicio técnico externo
+78,4,2025-09-06,Preventivo,Limpieza de filtros y refrigerante,3,283.9,Mantenimiento interno
+79,4,2025-10-04,Preventivo,Revisión de holguras y nivelación,4,357.92,Servicio técnico externo
+80,4,2025-11-01,Preventivo,Revisión general mensual,4,268.69,Mantenimiento interno
+81,4,2025-12-06,Preventivo,Limpieza de filtros y refrigerante,3,294.32,Mantenimiento interno
+82,4,2026-01-03,Preventivo,Engrase y revisión de niveles,2,159.62,Mantenimiento interno
+83,4,2026-02-07,Preventivo,Engrase y revisión de niveles,2,201.91,Mantenimiento interno
+84,4,2026-03-07,Preventivo,Revisión general mensual,4,244.56,Mantenimiento interno
+85,4,2026-04-04,Preventivo,Engrase y revisión de niveles,2,154.2,Servicio técnico externo
+86,4,2026-05-02,Preventivo,Engrase y revisión de niveles,4,249.04,Mantenimiento interno
+87,4,2026-06-06,Preventivo,Engrase y revisión de niveles,3,267.32,Mantenimiento interno
+88,4,2026-07-04,Preventivo,Revisión general mensual,4,239.79,Mantenimiento interno
+89,4,2026-08-01,Preventivo,Revisión de holguras y nivelación,2,222.22,Mantenimiento interno
+90,4,2026-09-05,Preventivo,Revisión de holguras y nivelación,4,270.14,Mantenimiento interno
+91,4,2026-10-03,Preventivo,Revisión de holguras y nivelación,3,263.37,Mantenimiento interno
+92,4,2026-11-07,Preventivo,Revisión general mensual,2,175.45,Mantenimiento interno
+93,5,2025-01-04,Preventivo,Limpieza de filtros y refrigerante,2,214.36,Mantenimiento interno
+94,5,2025-02-01,Preventivo,Limpieza de filtros y refrigerante,4,309.88,Mantenimiento interno
+95,5,2025-03-01,Preventivo,Limpieza de filtros y refrigerante,3,284.69,Servicio técnico externo
+96,5,2025-04-05,Preventivo,Engrase y revisión de niveles,2,138.37,Mantenimiento interno
+97,5,2025-05-03,Preventivo,Engrase y revisión de niveles,2,253.11,Servicio técnico externo
+98,5,2025-06-07,Preventivo,Revisión de holguras y nivelación,3,214.08,Mantenimiento interno
+99,5,2025-07-05,Preventivo,Revisión general mensual,3,164.01,Mantenimiento interno
+100,5,2025-08-02,Preventivo,Limpieza de filtros y refrigerante,3,254.07,Mantenimiento interno
+101,5,2025-09-06,Preventivo,Limpieza de filtros y refrigerante,3,320.14,Mantenimiento interno
+102,5,2025-10-04,Preventivo,Engrase y revisión de niveles,2,165.73,Mantenimiento interno
+103,5,2025-11-01,Preventivo,Limpieza de filtros y refrigerante,4,267.07,Mantenimiento interno
+104,5,2025-12-06,Preventivo,Engrase y revisión de niveles,3,253.41,Mantenimiento interno
+105,5,2026-01-03,Preventivo,Limpieza de filtros y refrigerante,2,134.0,Servicio técnico externo
+106,5,2026-02-07,Preventivo,Engrase y revisión de niveles,4,366.61,Mantenimiento interno
+107,5,2026-03-07,Preventivo,Limpieza de filtros y refrigerante,3,303.52,Mantenimiento interno
+108,5,2026-04-04,Preventivo,Revisión de holguras y nivelación,3,186.14,Servicio técnico externo
+109,5,2026-05-02,Preventivo,Limpieza de filtros y refrigerante,2,243.38,Servicio técnico externo
+110,5,2026-06-06,Preventivo,Revisión de holguras y nivelación,4,282.21,Servicio técnico externo
+111,5,2026-07-04,Preventivo,Engrase y revisión de niveles,2,269.88,Servicio técnico externo
+112,5,2026-08-01,Preventivo,Revisión general mensual,2,185.88,Servicio técnico externo
+113,5,2026-09-05,Preventivo,Revisión de holguras y nivelación,2,117.0,Servicio técnico externo
+114,5,2026-10-03,Preventivo,Limpieza de filtros y refrigerante,2,149.82,Mantenimiento interno
+115,5,2026-11-07,Preventivo,Revisión general mensual,3,282.3,Mantenimiento interno
+116,6,2025-01-04,Preventivo,Revisión general mensual,3,288.64,Mantenimiento interno
+117,6,2025-03-01,Preventivo,Revisión general mensual,3,294.7,Servicio técnico externo
+118,6,2025-06-07,Preventivo,Revisión de holguras y nivelación,2,199.76,Servicio técnico externo
+119,6,2025-11-01,Preventivo,Limpieza de filtros y refrigerante,3,252.5,Mantenimiento interno
+120,6,2026-02-07,Preventivo,Revisión general mensual,2,188.96,Mantenimiento interno
+121,6,2026-04-04,Preventivo,Revisión general mensual,4,262.58,Mantenimiento interno
+122,6,2026-06-06,Preventivo,Revisión de holguras y nivelación,2,210.3,Servicio técnico externo
+123,6,2026-07-04,Preventivo,Engrase y revisión de niveles,4,311.85,Servicio técnico externo
+124,6,2026-08-01,Preventivo,Revisión general mensual,4,224.62,Mantenimiento interno
+125,6,2026-09-05,Preventivo,Revisión de holguras y nivelación,4,334.58,Servicio técnico externo
+126,6,2026-10-03,Preventivo,Revisión de holguras y nivelación,3,322.11,Mantenimiento interno
+127,6,2026-11-07,Preventivo,Engrase y revisión de niveles,4,241.56,Servicio técnico externo
+128,7,2025-01-04,Preventivo,Revisión de holguras y nivelación,3,224.99,Mantenimiento interno
+129,7,2025-02-01,Preventivo,Limpieza de filtros y refrigerante,2,216.03,Servicio técnico externo
+130,7,2025-03-01,Preventivo,Revisión de holguras y nivelación,2,118.31,Mantenimiento interno
+131,7,2025-04-05,Preventivo,Revisión de holguras y nivelación,4,228.6,Servicio técnico externo
+132,7,2025-05-03,Preventivo,Limpieza de filtros y refrigerante,3,169.3,Servicio técnico externo
+133,7,2025-06-07,Preventivo,Engrase y revisión de niveles,3,244.9,Mantenimiento interno
+134,7,2025-07-05,Preventivo,Revisión de holguras y nivelación,4,364.99,Mantenimiento interno
+135,7,2025-08-02,Preventivo,Engrase y revisión de niveles,2,165.2,Mantenimiento interno
+136,7,2025-09-06,Preventivo,Revisión de holguras y nivelación,2,126.31,Servicio técnico externo
+137,7,2025-10-04,Preventivo,Revisión general mensual,3,278.27,Mantenimiento interno
+138,7,2025-11-01,Preventivo,Engrase y revisión de niveles,3,203.72,Servicio técnico externo
+139,7,2025-12-06,Preventivo,Revisión general mensual,2,151.35,Mantenimiento interno
+140,7,2026-01-03,Preventivo,Revisión general mensual,2,174.4,Mantenimiento interno
+141,7,2026-02-07,Preventivo,Revisión general mensual,4,245.21,Mantenimiento interno
+142,7,2026-03-07,Preventivo,Revisión de holguras y nivelación,4,345.04,Servicio técnico externo
+143,7,2026-04-04,Preventivo,Engrase y revisión de niveles,3,322.79,Mantenimiento interno
+144,7,2026-05-02,Preventivo,Revisión general mensual,3,167.14,Mantenimiento interno
+145,7,2026-06-06,Preventivo,Revisión general mensual,3,297.52,Servicio técnico externo
+146,7,2026-07-04,Preventivo,Revisión de holguras y nivelación,4,243.73,Mantenimiento interno
+147,7,2026-08-01,Preventivo,Limpieza de filtros y refrigerante,4,242.88,Mantenimiento interno
+148,7,2026-09-05,Preventivo,Revisión general mensual,3,245.04,Servicio técnico externo
+149,7,2026-10-03,Preventivo,Revisión general mensual,2,211.42,Mantenimiento interno
+150,7,2026-11-07,Preventivo,Limpieza de filtros y refrigerante,2,135.02,Mantenimiento interno
+151,8,2025-01-04,Preventivo,Revisión general mensual,3,242.75,Servicio técnico externo
+152,8,2025-02-01,Preventivo,Revisión de holguras y nivelación,2,273.15,Mantenimiento interno
+153,8,2025-03-01,Preventivo,Limpieza de filtros y refrigerante,4,276.34,Mantenimiento interno
+154,8,2025-04-05,Preventivo,Revisión de holguras y nivelación,3,297.25,Mantenimiento interno
+155,8,2025-05-03,Preventivo,Revisión de holguras y nivelación,3,322.87,Mantenimiento interno
+156,8,2025-06-07,Preventivo,Limpieza de filtros y refrigerante,4,326.96,Mantenimiento interno
+157,8,2025-07-05,Preventivo,Engrase y revisión de niveles,2,183.22,Servicio técnico externo
+158,8,2025-08-02,Preventivo,Engrase y revisión de niveles,4,326.15,Mantenimiento interno
+159,8,2025-09-06,Preventivo,Revisión general mensual,3,172.87,Servicio técnico externo
+160,8,2025-10-04,Preventivo,Revisión de holguras y nivelación,3,309.51,Mantenimiento interno
+161,8,2025-11-01,Preventivo,Engrase y revisión de niveles,2,253.27,Servicio técnico externo
+162,8,2025-12-06,Preventivo,Revisión de holguras y nivelación,4,367.35,Servicio técnico externo
+163,8,2026-01-03,Preventivo,Limpieza de filtros y refrigerante,3,261.94,Mantenimiento interno
+164,8,2026-02-07,Preventivo,Engrase y revisión de niveles,4,245.05,Servicio técnico externo
+165,8,2026-03-07,Preventivo,Engrase y revisión de niveles,3,319.69,Mantenimiento interno
+166,8,2026-04-04,Preventivo,Engrase y revisión de niveles,4,317.68,Servicio técnico externo
+167,8,2026-05-02,Preventivo,Revisión general mensual,3,186.76,Mantenimiento interno
+168,8,2026-06-06,Preventivo,Revisión general mensual,2,167.1,Mantenimiento interno
+169,8,2026-07-04,Preventivo,Limpieza de filtros y refrigerante,3,179.23,Mantenimiento interno
+170,8,2026-08-01,Preventivo,Limpieza de filtros y refrigerante,3,234.83,Servicio técnico externo
+171,8,2026-09-05,Preventivo,Revisión general mensual,2,191.26,Servicio técnico externo
+172,8,2026-10-03,Preventivo,Engrase y revisión de niveles,2,241.86,Mantenimiento interno
+173,8,2026-11-07,Preventivo,Limpieza de filtros y refrigerante,3,306.94,Servicio técnico externo
+174,6,2026-06-15,Revisión general,"Revisión general: sustitución de rodamientos del husillo, reparación del eje B y recalibrado",96,18650.0,Servicio técnico externo
