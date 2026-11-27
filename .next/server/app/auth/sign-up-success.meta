@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/auth/layout,_N_T_/auth/sign-up-success/layout,_N_T_/auth/sign-up-success/page,_N_T_/auth/sign-up-success"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/auth/sign-up-success/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/9b2f86d9fa19cf4768175a110371f7335016b784eafdbef03d11b8e55b15bb2c/$/auth/sign-up-success",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/auth/sign-up-success/page"
+    },
+    "isFallback": false
+  }
+}
