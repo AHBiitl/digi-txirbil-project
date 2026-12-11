@@ -9,7 +9,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-30 flex w-full justify-center border-b border-border/70 bg-background/90 backdrop-blur-xl">
       <div className="flex min-h-[4.5rem] w-full max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-3 sm:px-8">
-        <TxirbilBrand />
+        <TxirbilBrand accent="teal" />
         <nav
           aria-label="Navegación principal"
           className="order-3 flex w-full items-center justify-center gap-1 border border-border bg-card p-1 sm:order-none sm:w-auto sm:border-0 sm:bg-transparent sm:p-0"

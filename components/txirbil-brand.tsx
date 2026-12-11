@@ -4,13 +4,18 @@ type TxirbilBrandProps = {
   href?: string;
   compact?: boolean;
   light?: boolean;
+  accent?: "orange" | "teal";
 };
 
 export function TxirbilBrand({
   href = "/",
   compact = false,
   light = false,
+  accent = "orange",
 }: TxirbilBrandProps) {
+  const accentClass =
+    accent === "teal" ? "stroke-teal-700 dark:stroke-teal-300" : "";
+
   return (
     <Link
       href={href}
@@ -31,12 +36,14 @@ export function TxirbilBrand({
           strokeWidth="1.5"
         />
         <path
+          className={accentClass}
           d="M26.8 13.3a9 9 0 1 0 0 13.4 6.2 6.2 0 1 1 0-13.4Z"
           stroke="#E85D04"
           strokeWidth="2.5"
           strokeLinecap="square"
         />
         <path
+          className={accentClass}
           d="M20 20h12M28 16l4 4-4 4"
           stroke="#E85D04"
           strokeWidth="1.5"

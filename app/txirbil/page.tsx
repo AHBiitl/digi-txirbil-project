@@ -227,26 +227,38 @@ export default function TxirbilPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <section
-          aria-label="Datos principales de TXIRBIL"
-          className="-mt-5 grid grid-cols-2 gap-3 sm:-mt-6 sm:grid-cols-4"
-        >
-          {companyFacts.map(({ value, label }) => (
-            <div
-              key={label}
-              className="rounded-2xl border border-border/80 bg-card p-4 shadow-lg shadow-slate-950/5 sm:p-5"
-            >
-              <p className="text-2xl font-bold text-teal-700 dark:text-teal-300 sm:text-3xl">
-                {value}
-              </p>
-              <p className="mt-1 text-xs leading-5 text-muted-foreground sm:text-sm">
-                {label}
-              </p>
-            </div>
-          ))}
-        </section>
+      <section
+        aria-label="Datos principales de TXIRBIL"
+        className="border-y border-border bg-card"
+      >
+        <div className="mx-auto max-w-6xl px-5 py-7 sm:px-8 sm:py-8">
+          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-teal-800 dark:text-teal-200">
+              Datos de empresa
+            </h2>
+            <p className="font-mono text-[0.65rem] uppercase tracking-wider text-muted-foreground">
+              TXIRBIL Mecanizados S.L. · Bizkaia
+            </p>
+          </div>
+          <div className="grid grid-cols-2 border-l border-t border-border md:grid-cols-4">
+            {companyFacts.map(({ value, label }) => (
+              <div
+                key={label}
+                className="min-w-0 border-b border-r border-border bg-background p-4 sm:p-5"
+              >
+                <p className="text-2xl font-bold text-teal-700 dark:text-teal-300 sm:text-3xl">
+                  {value}
+                </p>
+                <p className="mt-1 text-xs leading-5 text-muted-foreground sm:text-sm">
+                  {label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <section className="grid gap-8 py-12 md:grid-cols-[0.8fr_1.2fr] md:py-14">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-300">

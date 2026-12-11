@@ -26,7 +26,12 @@ export async function AuthButton() {
           <span className="hidden sm:inline">Iniciar sesión</span>
         </Link>
       </Button>
-      <Button asChild size="sm" variant={"default"}>
+      <Button
+        asChild
+        size="sm"
+        variant={"default"}
+        className="bg-teal-700 text-white hover:bg-teal-800 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400"
+      >
         <Link href="/auth/sign-up">
           <span className="sm:hidden">Registro</span>
           <span className="hidden sm:inline">Crear cuenta</span>
