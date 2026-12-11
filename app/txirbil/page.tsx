@@ -176,38 +176,38 @@ export default function TxirbilPage() {
     <main className="min-h-screen bg-background text-foreground">
       <SiteHeader />
 
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-teal-950 to-slate-900 text-white">
+      <section className="relative overflow-hidden bg-gradient-to-br from-teal-50 via-cyan-50 to-sky-100 text-slate-950 dark:from-teal-950 dark:via-slate-950 dark:to-cyan-950 dark:text-white">
         <div
           aria-hidden="true"
-          className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl"
+          className="absolute -right-32 -top-32 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl dark:bg-teal-400/15"
         />
         <div
           aria-hidden="true"
-          className="absolute -bottom-40 left-1/4 h-80 w-80 rounded-full bg-sky-400/10 blur-3xl"
+          className="absolute -bottom-32 left-1/4 h-64 w-64 rounded-full bg-amber-300/20 blur-3xl dark:bg-sky-400/10"
         />
-        <div className="relative mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
+        <div className="relative mx-auto max-w-6xl px-5 py-9 sm:px-8 sm:py-12">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-teal-100 transition hover:bg-white/10"
+            className="inline-flex items-center gap-2 rounded-full border border-teal-800/15 bg-white/65 px-3.5 py-1.5 text-sm font-medium text-teal-900 transition hover:bg-white dark:border-white/15 dark:bg-white/5 dark:text-teal-100 dark:hover:bg-white/10"
           >
             <ArrowLeft aria-hidden="true" className="h-4 w-4" />
             Volver a inicio
           </Link>
 
-          <div className="mt-10 max-w-3xl">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-teal-200">
+          <div className="mt-6 max-w-3xl">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-teal-800 dark:text-teal-200">
               <Factory aria-hidden="true" className="h-4 w-4" />
               Empresa · Bizkaia
             </p>
-            <h1 className="mt-4 text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
+            <h1 className="mt-2 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
               TXIRBIL Mecanizados
             </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
+            <p className="mt-3 max-w-2xl text-base leading-7 text-slate-700 dark:text-slate-200 sm:text-lg">
               Taller de mecanizado de precisión por subcontratación. Una empresa
               familiar que transforma planos en piezas para sectores
               industriales exigentes.
             </p>
-            <div className="mt-7 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               {[
                 "Eólico",
                 "Ferroviario",
@@ -217,7 +217,7 @@ export default function TxirbilPage() {
               ].map((sector) => (
                 <span
                   key={sector}
-                  className="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-sm text-teal-50"
+                  className="rounded-full border border-teal-800/15 bg-white/60 px-3 py-1 text-xs font-medium text-teal-900 dark:border-white/15 dark:bg-white/5 dark:text-teal-50"
                 >
                   {sector}
                 </span>
@@ -230,7 +230,7 @@ export default function TxirbilPage() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <section
           aria-label="Datos principales de TXIRBIL"
-          className="-mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4"
+          className="-mt-5 grid grid-cols-2 gap-3 sm:-mt-6 sm:grid-cols-4"
         >
           {companyFacts.map(({ value, label }) => (
             <div
@@ -247,7 +247,7 @@ export default function TxirbilPage() {
           ))}
         </section>
 
-        <section className="grid gap-10 py-16 md:grid-cols-[0.8fr_1.2fr] md:py-20">
+        <section className="grid gap-8 py-12 md:grid-cols-[0.8fr_1.2fr] md:py-14">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-300">
               Quiénes somos
@@ -278,7 +278,7 @@ export default function TxirbilPage() {
           </div>
         </section>
 
-        <section className="border-t border-border/70 py-16 md:py-20">
+        <section className="border-t border-border/70 py-12 md:py-14">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-amber-700 dark:text-amber-300">
               El punto de partida
@@ -309,7 +309,7 @@ export default function TxirbilPage() {
           </div>
         </section>
 
-        <section className="border-t border-border/70 py-16 md:py-20">
+        <section className="border-t border-border/70 py-12 md:py-14">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700 dark:text-sky-300">
@@ -350,7 +350,7 @@ export default function TxirbilPage() {
           </div>
         </section>
 
-        <section className="border-t border-border/70 py-16 md:py-20">
+        <section className="border-t border-border/70 py-12 md:py-14">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-violet-700 dark:text-violet-300">
               Perfiles de uso
@@ -383,7 +383,7 @@ export default function TxirbilPage() {
           </div>
         </section>
 
-        <section className="border-t border-border/70 py-16 md:py-20">
+        <section className="border-t border-border/70 py-12 md:py-14">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-amber-700 dark:text-amber-300">
@@ -425,7 +425,7 @@ export default function TxirbilPage() {
           </div>
         </section>
 
-        <section className="border-t border-border/70 py-16 md:py-20">
+        <section className="border-t border-border/70 py-12 md:py-14">
           <div className="grid gap-8 lg:grid-cols-2">
             <article className="rounded-3xl bg-gradient-to-br from-teal-800 to-slate-900 p-6 text-white shadow-xl sm:p-8">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-teal-200">
