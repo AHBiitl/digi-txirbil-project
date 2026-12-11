@@ -1,6 +1,0 @@
-:HL["/_next/static/chunks/110q3q3izdv6_.css","style"]
-:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":"forgot-password","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"auth","h":96,"c":"$Q2"}]]
-0:{"b":"8Hd7objreTVl0fd3sEz1j","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

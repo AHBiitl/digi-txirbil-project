@@ -13,9 +13,7 @@ export default function Home() {
         </p>
         <h1 className="text-4xl font-bold">TXIRBIL Planta 4.0</h1>
         <p className="max-w-2xl text-lg text-muted-foreground">
-          Plataforma digital para controlar la producción, la calidad y el
-          mantenimiento de la planta en tiempo real, con analítica de datos e
-          inteligencia artificial.
+          Bienvenido a la planta de Aitor Bilbao
         </p>
         <div className="flex gap-3">
           <Link
