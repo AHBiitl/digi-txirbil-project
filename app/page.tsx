@@ -1,4 +1,12 @@
-import { ArrowDown, ArrowUpRight, BarChart3, Factory, LockKeyhole, Sparkles } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  BarChart3,
+  ChevronDown,
+  Factory,
+  LockKeyhole,
+  Sparkles,
+} from "lucide-react";
 import Link from "next/link";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -27,6 +35,62 @@ const highlights = [
     color:
       "bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300",
   },
+];
+
+const machineGroups = [
+  {
+    name: "Tornos CNC",
+    codes: "TC-01 · TC-02 · TC-03",
+    color: "bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-200",
+  },
+  {
+    name: "Centros de mecanizado",
+    codes: "CM-01 · CM-02 · CM-03",
+    color:
+      "bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-200",
+  },
+  {
+    name: "Rectificadora CNC",
+    codes: "RE-01",
+    color:
+      "bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-200",
+  },
+  {
+    name: "Fresadora convencional",
+    codes: "FC-01",
+    color:
+      "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-200",
+  },
+];
+
+const userProfiles = [
+  {
+    name: "Dirección",
+    description: "Supervisa los indicadores y la evolución de la planta.",
+    color: "border-teal-400",
+  },
+  {
+    name: "Calidad",
+    description: "Consulta inspecciones y no conformidades.",
+    color: "border-sky-400",
+  },
+  {
+    name: "Operación",
+    description: "Registra el parte del turno y las incidencias.",
+    color: "border-amber-400",
+  },
+  {
+    name: "Cliente",
+    description: "Consulta únicamente sus pedidos y su estado.",
+    color: "border-violet-400",
+  },
+];
+
+const projectData = [
+  { amount: "≈ 6.300", label: "partes de producción" },
+  { amount: "≈ 2.900", label: "inspecciones de calidad" },
+  { amount: "≈ 2.000", label: "incidencias" },
+  { amount: "≈ 570", label: "órdenes de fabricación" },
 ];
 
 export default function Home() {
@@ -207,6 +271,131 @@ export default function Home() {
                 </article>
               ))}
             </div>
+
+            <details className="group mt-10 overflow-hidden rounded-3xl border border-teal-900/10 bg-gradient-to-br from-teal-50/90 to-sky-50/80 shadow-sm dark:border-white/10 dark:from-teal-950/30 dark:to-slate-950/40">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 transition hover:bg-white/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring sm:p-6 [&::-webkit-details-marker]:hidden">
+                <span className="flex items-center gap-4">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-white dark:bg-teal-400 dark:text-slate-950">
+                    <Factory aria-hidden="true" className="h-5 w-5" />
+                  </span>
+                  <span>
+                    <span className="block text-lg font-semibold">
+                      Más información de TXIRBIL
+                    </span>
+                    <span className="mt-1 block text-sm text-muted-foreground">
+                      El taller, sus máquinas, sus perfiles y los datos del proyecto.
+                    </span>
+                  </span>
+                </span>
+                <span className="flex shrink-0 items-center gap-2 text-sm font-semibold text-teal-800 dark:text-teal-200">
+                  Ver ficha
+                  <ChevronDown
+                    aria-hidden="true"
+                    className="h-5 w-5 transition-transform group-open:rotate-180"
+                  />
+                </span>
+              </summary>
+
+              <div className="grid gap-8 border-t border-teal-900/10 bg-background/70 p-5 dark:border-white/10 sm:p-7 lg:grid-cols-2 lg:p-8">
+                <div className="space-y-8">
+                  <section>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">
+                      El taller
+                    </p>
+                    <h3 className="mt-2 text-xl font-bold">
+                      Precisión desde 1994
+                    </h3>
+                    <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                      TXIRBIL es una empresa ficticia de mecanizado por
+                      subcontratación situada en Bizkaia. Fabrica piezas de
+                      precisión para sectores como el eólico, ferroviario,
+                      aeronáutico, hidráulico y sanitario.
+                    </p>
+                  </section>
+
+                  <section>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">
+                      Medios productivos
+                    </p>
+                    <h3 className="mt-2 text-xl font-bold">
+                      Ocho máquinas, distintos procesos
+                    </h3>
+                    <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                      {machineGroups.map(({ name, codes, color }) => (
+                        <div
+                          key={name}
+                          className="rounded-xl border border-border/70 bg-card p-3"
+                        >
+                          <span
+                            className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ${color}`}
+                          >
+                            {name}
+                          </span>
+                          <p className="mt-2 text-xs font-medium text-muted-foreground">
+                            {codes}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+                </div>
+
+                <div className="space-y-8">
+                  <section>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">
+                      Una plataforma para cada perfil
+                    </p>
+                    <h3 className="mt-2 text-xl font-bold">
+                      La información adecuada para cada persona
+                    </h3>
+                    <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                      {userProfiles.map(({ name, description, color }) => (
+                        <div
+                          key={name}
+                          className={`rounded-xl border-l-4 ${color} bg-card p-3 shadow-sm`}
+                        >
+                          <h4 className="text-sm font-semibold">{name}</h4>
+                          <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                            {description}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </section>
+
+                  <section>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-700 dark:text-teal-300">
+                      Datos del proyecto
+                    </p>
+                    <h3 className="mt-2 text-xl font-bold">
+                      Historia para encontrar mejoras
+                    </h3>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      Registros ficticios de enero de 2025 a noviembre de 2026.
+                    </p>
+                    <div className="mt-4 grid grid-cols-2 gap-3">
+                      {projectData.map(({ amount, label }) => (
+                        <div
+                          key={label}
+                          className="rounded-xl border border-border/70 bg-card p-3"
+                        >
+                          <p className="text-xl font-bold text-teal-700 dark:text-teal-300">
+                            {amount}
+                          </p>
+                          <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                            {label}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                    <p className="mt-3 text-xs leading-5 text-muted-foreground">
+                      Estas cifras describen los archivos del proyecto; no son
+                      datos en tiempo real ni resultados actuales del panel.
+                    </p>
+                  </section>
+                </div>
+              </div>
+            </details>
           </div>
         </section>
 
