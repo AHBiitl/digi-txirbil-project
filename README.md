@@ -12,7 +12,17 @@
 ---
 
 ## 1. Qué es
-_En 3–4 líneas: qué problema de TXIRBIL resuelve tu plataforma y para quién._
+
+TXIRBIL Planta 4.0 es la plataforma web de gestión de planta de TXIRBIL
+Mecanizados S.L., un taller ficticio de mecanizado de precisión situado en
+Bizkaia. Su objetivo es reunir la información de órdenes de fabricación,
+partes de producción, incidencias y calidad que hasta ahora se gestionaba en
+papel y hojas de cálculo.
+
+La aplicación ofrece una portada pública y una zona privada para el personal
+de planta. Está construida con **Next.js App Router, React y TypeScript**,
+estilizada con **Tailwind CSS** y componentes de **shadcn/ui**. **Supabase**
+proporciona autenticación y base de datos; **Vercel** aloja la aplicación.
 
 ## 2. Funcionalidades
 _Marca lo que está terminado y añade capturas en `docs/capturas/`._
@@ -27,7 +37,36 @@ _Marca lo que está terminado y añade capturas en `docs/capturas/`._
 - [ ] Aviso legal, privacidad y cookies
 
 ## 3. Arquitectura
-_Dibuja (puede ser una imagen) quién habla con quién: navegador, Vercel (Next.js), Supabase (base de datos + Auth) y Gemini (IA). Indica dónde están guardadas las claves._
+
+```mermaid
+flowchart LR
+    Browser["Navegador"]
+
+    subgraph Vercel["Vercel · Next.js App Router"]
+        Proxy["Proxy / middleware<br/>Actualiza sesión y protege /protected"]
+        Routes["Zona pública<br/>/ y /legal/*"]
+        Private["Zona protegida<br/>/protected/*"]
+        Server["Componentes y rutas<br/>de servidor"]
+        Routes --> Server
+        Private --> Server
+    end
+
+    Auth["Supabase Auth<br/>Verifica la sesión"]
+    DB["Supabase PostgreSQL<br/>RLS filtra los datos"]
+    Gemini["Google Gemini<br/>Integración IA desde servidor"]
+
+    Browser -->|"HTTPS"| Proxy
+    Proxy -->|"Consulta de sesión"| Auth
+    Proxy -->|"Continúa a la ruta"| Routes
+    Proxy -->|"Sesión válida"| Private
+    Server -->|"Cliente Supabase del servidor"| DB
+    Server -.->|"Solo al habilitar módulos IA;<br/>datos mínimos necesarios"| Gemini
+```
+
+La URL y la clave publicable de Supabase se configuran como variables
+`NEXT_PUBLIC_*`. La clave de Gemini se guarda como variable de entorno del
+servidor, nunca en el navegador. La aplicación no debe utilizar la clave
+`service_role`.
 
 ## 4. Datos y analítica
 _Tablas usadas, KPI calculados y las 3 conclusiones de negocio más importantes que has descubierto._

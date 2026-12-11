@@ -1,224 +1,357 @@
 import {
+  ArrowDownRight,
   ArrowUpRight,
-  BarChart3,
-  Factory,
-  LockKeyhole,
-  Sparkles,
+  BadgeCheck,
+  Box,
+  Cog,
+  Crosshair,
+  Gauge,
+  Hexagon,
+  MoveRight,
+  ShieldCheck,
 } from "lucide-react";
 import Link from "next/link";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
-const highlights = [
+const sectors = [
+  { code: "01", name: "Aeronáutica", note: "Tolerancias exigentes" },
+  { code: "02", name: "Automoción", note: "Series y repetibilidad" },
+  { code: "03", name: "Energía / eólica", note: "Componentes industriales" },
+  { code: "04", name: "Máquina-herramienta", note: "Piezas bajo plano" },
+  { code: "05", name: "Ferroviario", note: "Fabricación por encargo" },
+  { code: "06", name: "Hidráulico y sanitario", note: "Mecanizado de precisión" },
+];
+
+const machines = [
   {
-    icon: BarChart3,
-    title: "Datos para decidir",
-    description:
-      "Producción, calidad y paradas en una visión más clara de la planta.",
-    color: "bg-sky-100 text-sky-700 dark:bg-sky-950 dark:text-sky-300",
+    code: "TC-01",
+    name: "Torno CNC · 2 ejes",
+    specification: "2012 / 2 turnos",
   },
   {
-    icon: LockKeyhole,
-    title: "Acceso protegido",
-    description:
-      "Cada persona consulta la información que corresponde a su trabajo.",
-    color:
-      "bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300",
+    code: "TC-02",
+    name: "Torno CNC · herramienta motorizada",
+    specification: "2019 / 3 turnos",
   },
   {
-    icon: Sparkles,
-    title: "IA con criterio",
-    description:
-      "Herramientas inteligentes para entender incidencias y apoyar al equipo.",
-    color:
-      "bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300",
+    code: "TC-03",
+    name: "Torno CNC · cabezal móvil",
+    specification: "2021 / 3 turnos",
+  },
+  {
+    code: "CM-01",
+    name: "Centro de mecanizado vertical · 3 ejes",
+    specification: "2015 / 2 turnos",
+  },
+  {
+    code: "CM-02",
+    name: "Centro de mecanizado vertical · 3 ejes",
+    specification: "2020 / 3 turnos",
+  },
+  {
+    code: "CM-03",
+    name: "Centro de mecanizado · 5 ejes",
+    specification: "2009 / 3 turnos",
+  },
+  {
+    code: "RE-01",
+    name: "Rectificadora cilíndrica CNC",
+    specification: "2014 / 2 turnos",
+  },
+  {
+    code: "FC-01",
+    name: "Fresadora convencional",
+    specification: "1998 / 1 turno",
   },
 ];
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen overflow-hidden bg-background text-foreground">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-teal-300/20 blur-3xl dark:bg-teal-500/10"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-36 top-96 h-96 w-96 rounded-full bg-amber-300/20 blur-3xl dark:bg-amber-500/10"
-      />
-      <div className="relative z-10 flex min-h-screen flex-col">
-        <SiteHeader />
+    <main className="min-h-screen overflow-hidden bg-background text-foreground">
+      <SiteHeader />
 
-        <section className="mx-auto grid w-full max-w-6xl flex-1 items-center gap-12 px-5 py-14 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-20">
-          <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-300/70 bg-amber-100/80 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-amber-900 dark:border-amber-800 dark:bg-amber-950/60 dark:text-amber-200">
-              <span className="h-2 w-2 rounded-full bg-amber-500" />
-              Mecanizado de precisión · Bizkaia
-            </div>
-            <p className="mt-6 text-sm font-medium text-muted-foreground">
-              Bienvenido a la planta de Aitor Bilbao
+      <section className="relative border-b border-border">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[linear-gradient(135deg,transparent_49.9%,hsl(var(--foreground)/0.07)_50%,transparent_50.1%)]"
+        />
+        <div className="relative mx-auto grid min-h-[620px] max-w-6xl items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
+          <div className="max-w-3xl">
+            <p className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground">
+              <span className="h-px w-8 bg-[#E85D04]" />
+              Mecanizado de precisión · Bizkaia · Desde 1994
             </p>
-            <h1 className="mt-3 text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-              Una planta
-              <span className="mt-1 block bg-gradient-to-r from-teal-700 via-teal-600 to-sky-600 bg-clip-text text-transparent dark:from-teal-300 dark:via-teal-200 dark:to-sky-300">
-                más conectada.
-              </span>
+            <h1 className="mt-7 max-w-3xl text-5xl font-bold leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
+              Precisión que
+              <span className="block text-[#E85D04]">mueve industria.</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-muted-foreground">
-              Producción, calidad y mantenimiento en un mismo lugar. TXIRBIL
-              Planta 4.0 convierte los datos del taller en información útil para
-              tomar mejores decisiones.
+            <p className="mt-7 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg sm:leading-8">
+              Piezas mecanizadas bajo plano. Una planta conectada para seguir
+              producción, calidad e incidencias con trazabilidad de principio a
+              fin.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
-                href="/protected"
-                className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground shadow-lg shadow-teal-900/15 transition hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                href="/auth/login"
+                className="group inline-flex min-h-14 items-center justify-between gap-8 border border-[#E85D04] bg-[#E85D04] px-5 font-semibold text-white transition-colors hover:bg-[#c84f00] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E85D04] focus-visible:ring-offset-2"
               >
-                Entrar al panel
+                <span>Acceso a planta</span>
                 <ArrowUpRight
                   aria-hidden="true"
-                  className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  className="h-5 w-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
               </Link>
-              <Link
-                href="/txirbil"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-border bg-card/80 px-5 py-3 text-sm font-semibold transition hover:border-teal-500/50 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+              <a
+                href="#capacidades"
+                className="inline-flex min-h-14 items-center justify-between gap-8 border border-border bg-card px-5 font-semibold transition-colors hover:border-foreground/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
-                Conoce TXIRBIL
-                <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-              </Link>
+                Capacidades
+                <ArrowDownRight aria-hidden="true" className="h-5 w-5" />
+              </a>
             </div>
-            <div className="mt-8 flex items-center gap-2 text-sm text-muted-foreground">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300">
-                <LockKeyhole aria-hidden="true" className="h-3.5 w-3.5" />
+            <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-border pt-5 font-mono text-[0.68rem] uppercase tracking-[0.12em] text-muted-foreground">
+              <span className="inline-flex items-center gap-2">
+                <ShieldCheck aria-hidden="true" className="h-4 w-4 text-[#E85D04]" />
+                Trazabilidad
               </span>
-              Acceso seguro para cada perfil de la planta
+              <span className="inline-flex items-center gap-2">
+                <Crosshair aria-hidden="true" className="h-4 w-4 text-[#E85D04]" />
+                Control dimensional
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <Gauge aria-hidden="true" className="h-4 w-4 text-[#E85D04]" />
+                Seguimiento productivo
+              </span>
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-lg">
-            <div
-              aria-hidden="true"
-              className="absolute -inset-4 rotate-3 rounded-[2rem] bg-gradient-to-br from-teal-400/30 via-sky-400/20 to-amber-300/30 blur-sm"
-            />
-            <div className="relative overflow-hidden rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-slate-950 via-slate-900 to-teal-950 p-6 text-white shadow-2xl shadow-teal-950/20 sm:p-8">
-              <div
-                aria-hidden="true"
-                className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-teal-400/15 blur-3xl"
-              />
-              <div className="relative flex items-start justify-between gap-4">
+          <div className="relative mx-auto w-full max-w-md">
+            <div className="absolute -inset-3 border border-dashed border-border" />
+            <div className="relative border border-border bg-card p-5 sm:p-7">
+              <div className="flex items-start justify-between border-b border-border pb-5">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-teal-200">
-                    TXIRBIL · PLANTA 4.0
+                  <p className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-[#E85D04]">
+                    Ficha de proceso / 001
                   </p>
-                  <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
-                    Del taller al dato.
+                  <h2 className="mt-2 text-xl font-bold tracking-tight">
+                    TXIRBIL Mecanizados
                   </h2>
-                  <p className="mt-2 text-sm text-slate-300">
-                    Una forma más sencilla de seguir el trabajo de planta.
-                  </p>
                 </div>
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/10 text-teal-200">
-                  <Factory aria-hidden="true" className="h-6 w-6" />
-                </div>
-              </div>
-
-              <div className="relative mt-8 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-sky-400/15 text-sky-200">
-                    <BarChart3 aria-hidden="true" className="h-5 w-5" />
-                  </div>
-                  <p className="mt-4 text-sm font-semibold">Producción</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-300">
-                    Partes por máquina y turno
-                  </p>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.07] p-4">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-400/15 text-amber-200">
-                    <Sparkles aria-hidden="true" className="h-5 w-5" />
-                  </div>
-                  <p className="mt-4 text-sm font-semibold">Mejora continua</p>
-                  <p className="mt-1 text-xs leading-5 text-slate-300">
-                    Calidad e incidencias más visibles
-                  </p>
-                </div>
-              </div>
-
-              <div className="relative mt-4 rounded-2xl border border-white/10 bg-slate-950/40 p-4">
-                <div className="flex items-center justify-between gap-3">
-                  <p className="text-xs font-medium text-slate-300">
-                    Información conectada
-                  </p>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-400/10 px-2.5 py-1 text-[11px] font-medium text-emerald-200">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
-                    Producción · Calidad · Equipo
-                  </span>
-                </div>
-                <div
+                <Hexagon
                   aria-hidden="true"
-                  className="mt-4 flex h-12 items-end gap-1.5"
-                >
-                  {[34, 52, 42, 73, 56, 88, 63, 96, 70, 82, 58, 76].map(
-                    (height, index) => (
-                      <span
-                        key={index}
-                        className={`flex-1 rounded-t-sm ${
-                          index > 8 ? "bg-amber-300" : "bg-teal-300"
-                        } opacity-90`}
-                        style={{ height: `${height}%` }}
-                      />
-                    ),
-                  )}
-                </div>
-                <p className="mt-2 text-[10px] text-slate-400">
-                  Ilustración de la plataforma · no representa datos en tiempo real
-                </p>
+                  className="h-7 w-7 text-[#E85D04]"
+                  strokeWidth={1.5}
+                />
               </div>
+              <div className="grid grid-cols-2 divide-x divide-y divide-border border-b border-border">
+                <div className="p-4">
+                  <p className="font-mono text-[0.62rem] uppercase tracking-wider text-muted-foreground">
+                    Experiencia
+                  </p>
+                  <p className="mt-2 text-2xl font-bold">1994</p>
+                  <p className="mt-1 text-xs text-muted-foreground">Fundación</p>
+                </div>
+                <div className="p-4">
+                  <p className="font-mono text-[0.62rem] uppercase tracking-wider text-muted-foreground">
+                    Parque
+                  </p>
+                  <p className="mt-2 text-2xl font-bold">08</p>
+                  <p className="mt-1 text-xs text-muted-foreground">Máquinas</p>
+                </div>
+                <div className="p-4">
+                  <p className="font-mono text-[0.62rem] uppercase tracking-wider text-muted-foreground">
+                    Calidad
+                  </p>
+                  <p className="mt-2 text-2xl font-bold">ISO 9001</p>
+                  <p className="mt-1 text-xs text-muted-foreground">Certificación</p>
+                </div>
+                <div className="p-4">
+                  <p className="font-mono text-[0.62rem] uppercase tracking-wider text-muted-foreground">
+                    Equipo
+                  </p>
+                  <p className="mt-2 text-2xl font-bold">34</p>
+                  <p className="mt-1 text-xs text-muted-foreground">Personas</p>
+                </div>
+              </div>
+              <div className="mt-5 flex items-center justify-between gap-3 font-mono text-[0.65rem] uppercase tracking-[0.1em] text-muted-foreground">
+                <span>Margen izquierda · Bizkaia</span>
+                <span className="flex items-center gap-2 text-foreground">
+                  <span className="h-2 w-2 bg-[#E85D04]" />
+                  Planta 4.0
+                </span>
+              </div>
+              <div className="mt-6 flex h-16 items-end gap-1 border-b border-border pb-1">
+                {[24, 38, 31, 55, 47, 70, 50, 84, 66, 94, 72, 81, 57, 78].map(
+                  (height, index) => (
+                    <span
+                      key={index}
+                      className={`flex-1 ${index === 9 ? "bg-[#E85D04]" : "bg-foreground/20"}`}
+                      style={{ height: `${height}%` }}
+                    />
+                  ),
+                )}
+              </div>
+              <p className="mt-2 font-mono text-[0.58rem] text-muted-foreground">
+                GRÁFICO ILUSTRATIVO · SIN DATOS EN TIEMPO REAL
+              </p>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section
-          id="plataforma"
-          className="border-t border-border/70 bg-card/55 px-5 py-14 sm:px-8 sm:py-16"
-        >
-          <div className="mx-auto max-w-6xl">
-            <div className="max-w-xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700 dark:text-teal-300">
-                Una visión más clara
+      <section id="empresa" className="border-b border-border">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-14 sm:px-8 md:grid-cols-[0.7fr_1.3fr] md:py-20">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#E85D04]">
+              01 / Quiénes somos
+            </p>
+            <h2 className="mt-4 max-w-sm text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
+              Oficio industrial. Control en cada operación.
+            </h2>
+          </div>
+          <div className="space-y-5 text-base leading-7 text-muted-foreground">
+            <p>
+              TXIRBIL Mecanizados S.L. es un taller familiar de mecanizado de
+              precisión por subcontratación. Desde Bizkaia fabricamos piezas a
+              plano para clientes industriales, combinando experiencia de
+              taller con procesos de calidad y mejora continua.
+            </p>
+            <p>
+              La plataforma Planta 4.0 organiza los partes de producción, las
+              incidencias y la información de calidad para que el equipo pueda
+              seguir cada orden y tomar decisiones con datos fiables, sin
+              perder de vista la trazabilidad ni la protección de la
+              información.
+            </p>
+            <Link
+              href="/txirbil"
+              className="inline-flex min-h-11 items-center gap-3 font-semibold text-foreground underline decoration-[#E85D04] decoration-2 underline-offset-4 hover:text-[#E85D04]"
+            >
+              Más sobre TXIRBIL
+              <MoveRight aria-hidden="true" className="h-4 w-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section id="sectores" className="border-b border-border bg-card">
+        <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 md:py-20">
+          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#E85D04]">
+                02 / Sectores
               </p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
-                El trabajo de planta, mejor conectado.
+                Fabricación para industria exigente.
               </h2>
-              <p className="mt-3 leading-7 text-muted-foreground">
-                Una plataforma diseñada alrededor de las personas, las máquinas
-                y las decisiones diarias de TXIRBIL.
-              </p>
             </div>
-            <div className="mt-8 grid gap-4 md:grid-cols-3">
-              {highlights.map(({ icon: Icon, title, description, color }) => (
-                <article
-                  key={title}
-                  className="group rounded-2xl border border-border/80 bg-card p-5 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-teal-500/40 hover:shadow-lg hover:shadow-teal-950/5 sm:p-6"
-                >
-                  <div
-                    className={`flex h-11 w-11 items-center justify-center rounded-xl ${color}`}
-                  >
-                    <Icon aria-hidden="true" className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-5 text-lg font-semibold">{title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                    {description}
-                  </p>
-                </article>
-              ))}
-            </div>
-
+            <p className="max-w-md text-sm leading-6 text-muted-foreground">
+              Piezas bajo plano para sectores con requisitos de calidad,
+              repetibilidad y seguimiento de proceso.
+            </p>
           </div>
-        </section>
+          <div className="mt-8 grid border-l border-t border-border sm:grid-cols-2 lg:grid-cols-3">
+            {sectors.map(({ code, name, note }) => (
+              <article
+                key={code}
+                className="min-h-36 border-b border-r border-border p-5 transition-colors hover:bg-background sm:p-6"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <p className="font-mono text-xs text-[#E85D04]">{code}</p>
+                  <Box aria-hidden="true" className="h-4 w-4 text-muted-foreground" />
+                </div>
+                <h3 className="mt-5 text-lg font-semibold">{name}</h3>
+                <p className="mt-1 font-mono text-[0.65rem] uppercase tracking-wide text-muted-foreground">
+                  {note}
+                </p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-4 text-xs leading-5 text-muted-foreground">
+            El dosier de empresa identifica expresamente los sectores
+            aeronáutico, eólico, ferroviario, hidráulico y sanitario.
+          </p>
+        </div>
+      </section>
 
-        <SiteFooter />
-      </div>
+      <section id="capacidades" className="border-b border-border">
+        <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 md:py-20">
+          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#E85D04]">
+                03 / Medios productivos
+              </p>
+              <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+                Parque de máquinas.
+              </h2>
+            </div>
+            <p className="max-w-md text-sm leading-6 text-muted-foreground">
+              Equipos y datos tomados del dosier de TXIRBIL. Las cotas de
+              recorrido y las tolerancias específicas no están documentadas
+              aquí.
+            </p>
+          </div>
+          <div className="mt-8 overflow-x-auto border border-border">
+            <table className="w-full min-w-[560px] border-collapse text-left">
+              <thead className="bg-card">
+                <tr className="border-b border-border font-mono text-[0.65rem] uppercase tracking-[0.12em] text-muted-foreground">
+                  <th scope="col" className="px-4 py-4 font-medium sm:px-6">Código</th>
+                  <th scope="col" className="px-4 py-4 font-medium sm:px-6">Equipo</th>
+                  <th scope="col" className="px-4 py-4 font-medium sm:px-6">Especificación</th>
+                </tr>
+              </thead>
+              <tbody>
+                {machines.map(({ code, name, specification }) => (
+                  <tr
+                    key={code}
+                    className="border-b border-border last:border-b-0 hover:bg-card"
+                  >
+                    <td className="whitespace-nowrap px-4 py-4 font-mono text-xs font-semibold text-[#E85D04] sm:px-6">
+                      {code}
+                    </td>
+                    <td className="px-4 py-4 text-sm font-medium sm:px-6">{name}</td>
+                    <td className="whitespace-nowrap px-4 py-4 font-mono text-xs text-muted-foreground sm:px-6">
+                      {specification}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-4 flex items-start gap-3 border-l-2 border-[#E85D04] bg-card px-4 py-3 text-xs leading-5 text-muted-foreground">
+            <BadgeCheck aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#E85D04]" />
+            El centro de mecanizado CM-03 es de 5 ejes. El dosier no especifica
+            una CMM ni recorridos o tolerancias por máquina; no se muestran como
+            datos confirmados.
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#181A1F] text-white">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-center md:py-16">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-[#ff8a3d]">
+              TXIRBIL Planta 4.0
+            </p>
+            <h2 className="mt-3 max-w-2xl text-3xl font-bold tracking-tight sm:text-4xl">
+              La planta, mejor conectada.
+            </h2>
+            <p className="mt-3 max-w-xl text-sm leading-6 text-white/65">
+              Acceso para el equipo de producción, calidad y dirección.
+            </p>
+          </div>
+          <Link
+            href="/auth/login"
+            className="inline-flex min-h-14 w-full items-center justify-between gap-8 border border-[#E85D04] bg-[#E85D04] px-5 font-semibold text-white transition-colors hover:bg-[#c84f00] sm:w-auto"
+          >
+            Entrar a la planta
+            <Cog aria-hidden="true" className="h-5 w-5" />
+          </Link>
+        </div>
+      </section>
+
+      <SiteFooter />
     </main>
   );
 }
